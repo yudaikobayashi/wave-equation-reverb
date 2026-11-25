@@ -1,0 +1,7 @@
+__pycache__/
+.mypy_cache/
+*.npy
+/*.wav
+answer*.txt
+*log*.txt
+local/
